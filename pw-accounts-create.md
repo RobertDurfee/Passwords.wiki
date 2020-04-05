@@ -28,7 +28,7 @@ Password of the account resource to create.
 
 These flags are available to all commands: [`--certificate`](./pw#global-flags), [`--certificate-authority`](./pw#global-flags), [`--configuration`](./pw#global-flags), [`--key`](./pw#global-flags), [`--no-colors`](./pw#global-flags), [`--one`](./pw#global-flags), and [`--yes`](./pw#global-flags).
 
-## Examples
+## Example
 
 ```
 pw accounts create example.domain.name exampleUsername examplePassword
