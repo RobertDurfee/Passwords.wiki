@@ -1,4 +1,4 @@
-Manages remote encrypted password storage.
+REST API for remote encrypted password storage.
 
 ## Service: `api.passwords.durfee.io`
 
