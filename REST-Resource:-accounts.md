@@ -1,4 +1,4 @@
-# Resource: `account`
+## Resource: `account`
 
 Represents an account resource.
 
