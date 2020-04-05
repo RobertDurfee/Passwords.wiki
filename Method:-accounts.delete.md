@@ -1,5 +1,3 @@
-# Method: `accounts.delete`
-
 Deletes the specified account resource.
 
 ## HTTP request
