@@ -1,4 +1,4 @@
-Sets an account's password.
+Sets an account resource's password.
 
 ## HTTP request
 
