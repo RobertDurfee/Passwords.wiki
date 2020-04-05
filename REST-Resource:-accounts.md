@@ -18,7 +18,7 @@ An account resource includes the encrypted login information for a provided webs
 }
 ```
 
-| Field |   |
+| Fields |   |
 |:--|---|
 | `id` | `string` <br><br> The unique identifier for the account resource. This identifier is defined by the server. |
 | `createdTimestamp` | `string` <br><br> The time when the account resource was first created. |
@@ -30,7 +30,7 @@ An account resource includes the encrypted login information for a provided webs
 | `username` | `string` <br><br> The username for the account resource. |
 | `password` | `string` <br><br> The password for the account resource. This field is encrypted using the AES encryption key in the `key` field. |
 
-| Method |   |
+| Methods |   |
 |:--|---|
 | [`delete`](./Method:-accounts.delete) | Deletes the specified account resource. |
 | [`get`](./Method:-accounts.get) | Returns the specified account resource. |
