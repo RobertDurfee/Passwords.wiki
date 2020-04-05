@@ -12,7 +12,7 @@ Command-line interface for remote encrypted password storage.
 | [`one`](./Option:-one) | `--one` <br><br> Only display the first result.  |
 | [`yes`](./Option:-yes) | `--yes` <br><br> Automatic yes to prompts; assume `yes` as answer to all prompts and run non-interactively. |
 
-## Global Commands
+## Commands
 
 | Commands |   |
 |:--|---|
