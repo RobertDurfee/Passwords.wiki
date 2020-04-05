@@ -1,6 +1,6 @@
 **Passwords API**
 - [Overview]()
-- **REST Resources**: **`accounts`**
+- **`accounts`**
     - [Overview]()
     - [`delete`]()
     - [`get`]()
