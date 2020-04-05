@@ -18,3 +18,4 @@
     - [`list`](./pw-accounts-list)
     - [`set-password`](./pw-accounts-set‐password)
     - [`set-username`](./pw-accounts-set‐username)
+- [**`init`**](./pw-init)
