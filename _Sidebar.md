@@ -10,9 +10,11 @@
     - [`setUsername`](./Method:-accounts.setUsername)
 
 **Passwords CLI**
-- [Overview](./Passwords-CLI)
-- [`delete`](./Command:-delete)
-- [`get`](./Command:-get)
-- [`insert`](./Command:-insert)
-- [`set-password`](./Command:-set‐password)
-- [`set-username`](./Command:-set‐username)
+- [Overview](./pw)
+- **`accounts`**
+    - [Overview](./pw-accounts)
+    - [`delete`](./pw-accounts-delete)
+    - [`get`](./pw-accounts-get)
+    - [`insert`](./pw-account-insert)
+    - [`set-password`](./pw-accounts-set‐password)
+    - [`set-username`](./pw-accounts-set‐username)
