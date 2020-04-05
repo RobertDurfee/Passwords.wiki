@@ -42,11 +42,15 @@ Automatic `yes` to prompts; assume `yes` as answer to all prompts and run non-in
 
 ## Groups
 
+_`GROUP`_ is one of the following:
+
 [`accounts`](./pw-accounts)
 
 Create and manipulate account resources.
 
 ## Commands
+
+_`COMMAND`_ is one of the following:
 
 [`init`](./pw-init)
 
