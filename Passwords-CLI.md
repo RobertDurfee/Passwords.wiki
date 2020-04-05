@@ -1,5 +1,7 @@
 Command-line interface for remote encrypted password storage.
 
+## Global Options
+
 | Options |   |
 |:--|---|
 | [`certificate`](./Option:-certificate) | `--certificate <certificate>` <br><br> Location of certificate to use for encryption and remote authentication. |
@@ -9,6 +11,8 @@ Command-line interface for remote encrypted password storage.
 | [`no-colors`](./Option:-no‐colors) | `--no-colors` <br><br> Do not use colors in the console output. |
 | [`one`](./Option:-one) | `--one` <br><br> Only display the first result.  |
 | [`yes`](./Option:-yes) | `--yes` <br><br> Automatic yes to prompts; assume `yes` as answer to all prompts and run non-interactively. |
+
+## Global Commands
 
 | Commands |   |
 |:--|---|
