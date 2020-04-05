@@ -14,13 +14,13 @@ The service endpoint is the base URL that specifies the network address of the A
 https://api.passwords.durfee.io
 ```
 
-## REST Resource: [`accounts`]()
+## REST Resource: [`accounts`](./REST-Resource:-accounts)
 
 | Methods |   |
 |:--|---|
-| [`delete`]() | `DELETE /accounts/{resourceId}` <br><br> Deletes the specified account resource. |
-| [`get`]() | `GET /accounts/{resourceId}` <br><br> Returns the specified account resource. |
-| [`insert`]() | `POST /accounts` <br><br> Creates an account resource using the data included in the request. |
-| [`list`]() | `GET /accounts` <br><br> Retrieves the list of account resources. |
-| [`setPassword`]() | `POST /accounts/{resourceId}/setPassword` <br><br> Sets an account resource's password. |
-| [`setUsername`]() | `POST /accounts/{resourceId}/setUsername` <br><br> Sets an account resource's username. |
+| [`delete`](./Method:-accounts.delete) | `DELETE /accounts/{resourceId}` <br><br> Deletes the specified account resource. |
+| [`get`](./Method:-accounts.get) | `GET /accounts/{resourceId}` <br><br> Returns the specified account resource. |
+| [`insert`](./Method:-accounts.insert) | `POST /accounts` <br><br> Creates an account resource using the data included in the request. |
+| [`list`](./Method:-accounts.list) | `GET /accounts` <br><br> Retrieves the list of account resources. |
+| [`setPassword`](./Method:-accounts.setPassword) | `POST /accounts/{resourceId}/setPassword` <br><br> Sets an account resource's password. |
+| [`setUsername`](./Method:-accounts.setUsernane) | `POST /accounts/{resourceId}/setUsername` <br><br> Sets an account resource's username. |
