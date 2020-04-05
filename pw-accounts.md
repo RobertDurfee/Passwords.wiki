@@ -4,7 +4,7 @@
 
 ## Synopsis
 
-[`pw`](./pw) [`accounts`](#name) _[`COMMAND`](#commands)_ [_[`PW_WIDE_FLAG`](./#pw-wide-flags)_]
+[`pw`](./pw) [`accounts`](#name) _[`COMMAND`](#commands)_ [_[`PW_WIDE_FLAG`](#pw-wide-flags)_]
 
 ## Description
 
