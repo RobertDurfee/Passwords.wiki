@@ -8,3 +8,6 @@
     - [`list`](./Method:-accounts.list)
     - [`setPassword`](./Method:-accounts.setPassword)
     - [`setUsername`](./Method:-accounts.setUsername)
+
+**Passwords CLI**
+- [Overview](./Passwords-CLI)
