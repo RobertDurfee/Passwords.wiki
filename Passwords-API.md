@@ -16,7 +16,7 @@ https://api.passwords.durfee.io
 
 ## REST Resource: [`accounts`](./REST-Resource:-accounts)
 
-| Methods |   |
+| Method |   |
 |:--|---|
 | [`delete`](./Method:-accounts.delete) | `DELETE /accounts/{resourceId}` <br><br> Deletes the specified account resource. |
 | [`get`](./Method:-accounts.get) | `GET /accounts/{resourceId}` <br><br> Returns the specified account resource. |
