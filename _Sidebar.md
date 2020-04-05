@@ -6,5 +6,5 @@
     - [`get`](./Method:-accounts.get)
     - [`insert`](./Method:-accounts.insert)
     - [`list`](./Method:-accounts.list)
-    - [`setPassword`](./Method:-accounts.setPasswords)
+    - [`setPassword`](./Method:-accounts.setPassword)
     - [`setUsername`](./Method:-accounts.setUsername)
