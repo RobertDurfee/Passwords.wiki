@@ -1,12 +1,10 @@
 **Passwords API**
-- [Overview](Passwords-API)
+- [Overview](./Passwords-API)
 - **`accounts`**
-    - [Overview](REST-Resource:-accounts)
-    - [`delete`]()
-    - [`get`]()
-    - [`insert`]()
-    - [`list`]()
-    - [`setPassword`]()
-    - [`setUsername`]()
-
-
+    - [Overview](./REST-Resource:-accounts)
+    - [`delete`](./Method:-accounts.delete)
+    - [`get`](./Method:-accounts.get)
+    - [`insert`](./Method:-accounts.insert)
+    - [`list`](./Method:-accounts.list)
+    - [`setPassword`](./Method:-accounts.setPasswords)
+    - [`setUsername`](./Method:-accounts.setUsername)
