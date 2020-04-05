@@ -38,7 +38,7 @@ If successful, the response body contains data with the following structure:
 }
 ```
 
-| Fields |   |
+| Field |   |
 |:--|---|
 | `id` | `string` <br><br> The unique identifier for the account resource. This identifier is defined by the server. |
 | `createdTimestamp` | `string` <br><br> The time when the account resource was first created. |
