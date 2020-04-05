@@ -1,7 +1,7 @@
 **Passwords API**
 - [Overview](Passwords-API)
 - **`accounts`**
-    - [Overview]()
+    - [Overview](REST-Resource:-accounts)
     - [`delete`]()
     - [`get`]()
     - [`insert`]()
