@@ -18,6 +18,10 @@ These flags are available to all commands: [`--certificate`](./pw#global-flags),
 
 _`COMMAND`_ is one of the following:
 
+[`create`](./pw-accounts-create)
+
+Create account resources.
+
 [`delete`](./pw-accounts-delete)
 
 Delete account resources.
@@ -25,10 +29,6 @@ Delete account resources.
 [`list`](./pw-accounts-list)
 
 List account resources.
-
-[`create`](./pw-accounts-create)
-
-Create account resources.
 
 [`set-password`](./pw-accounts-set‐password)
 
