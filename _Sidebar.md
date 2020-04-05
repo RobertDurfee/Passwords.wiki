@@ -13,7 +13,7 @@
 - [Overview](./pw)
 - **`accounts`**
     - [Overview](./pw-accounts)
-    - [`create`](./pw-account-create)
+    - [`create`](./pw-accounts-create)
     - [`delete`](./pw-accounts-delete)
     - [`list`](./pw-accounts-list)
     - [`set-password`](./pw-accounts-set‐password)
