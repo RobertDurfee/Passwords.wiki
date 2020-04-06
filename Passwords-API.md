@@ -2,7 +2,7 @@ REST API for remote encrypted password storage.
 
 ## Service: `api.passwords.durfee.io`
 
-The Passwords API is provided by this service. It is recommended to use the provided [command-line interface](). If your application needs to call this service using your own libraries, you should use the following information when making the API requests.
+The Passwords API is provided by this service. It is recommended to use the provided [command-line interface](./pw). If your application needs to call this service using your own libraries, you should use the following information when making the API requests.
 
 Note: If you use this service directly, you are responsible for managing password encryption. This service assumes provided information is already encrypted.
 
