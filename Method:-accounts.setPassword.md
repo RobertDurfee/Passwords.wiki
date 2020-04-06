@@ -22,12 +22,16 @@ The request body contains data with the following structure:
 
 ```
 {
+    "key": string,
+    "iv": string,
     "password": string
 }
 ```
 
 | Fields |   |
 |:--|---|
+| `key` | `string` <br><br> The AES encryption key used to encrypt the password field. This field is encrypted using the user's public key. |
+| `iv` | `string` <br><br> The AES initialization vector used to encrypt the password field. |
 | `password` | `string` <br><br> The password for the account resource. This field is encrypted using the AES encryption key in the `key` field. |
 
 ## Response body
@@ -71,6 +75,8 @@ curl \
     "https://api.passwords.durfee.io/accounts/5e7be4d894ab3d01651df603/setPassword" \
     -H "Content-Type: application/json" \
     -d '{
+       "key": "exampleKey",
+       "iv": "exampleIV",
        "password": "examplePassword"
     }'
 ```
