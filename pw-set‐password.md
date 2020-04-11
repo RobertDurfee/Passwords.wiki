@@ -1,6 +1,6 @@
 ## Name
 
-`pw accounts set-password` - sets the password for account resources.
+`pw set-password` - sets the password for account resources.
 
 ## Synopsis
 
@@ -8,7 +8,7 @@
 
 ## Description
 
-`pw accounts set-password` sets the password of one or more account resources.
+`pw set-password` sets the password of one or more account resources.
 
 ## Positional Arguments
 
@@ -85,5 +85,5 @@ These flags are available to all commands: [`--certificate`](./pw#global-flags),
 ## Example
 
 ```
-pw accounts set-password examplePassword --domain-name=example.domain.name
+pw set-password examplePassword --domain-name=example.domain.name
 ```
