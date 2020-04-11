@@ -31,5 +31,5 @@ These flags are available to all commands: [`--certificate`](./pw#global-flags),
 ## Example
 
 ```
-pw accounts create example.domain.name exampleUsername examplePassword
+pw create example.domain.name exampleUsername examplePassword
 ```
