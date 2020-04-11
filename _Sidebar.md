@@ -11,11 +11,9 @@
 
 **Passwords CLI**
 - [Overview](./pw)
-- **`accounts`**
-    - [Overview](./pw-accounts)
-    - [`create`](./pw-accounts-create)
-    - [`delete`](./pw-accounts-delete)
-    - [`list`](./pw-accounts-list)
-    - [`set-password`](./pw-accounts-set‐password)
-    - [`set-username`](./pw-accounts-set‐username)
-- [**`init`**](./pw-init)
+- [`init`](./pw-init)
+- [`create`](./pw-create)
+- [`delete`](./pw-delete)
+- [`list`](./pw-list)
+- [`set-password`](./pw-set‐password)
+- [`set-username`](./pw-set‐username)
