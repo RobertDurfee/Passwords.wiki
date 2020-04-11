@@ -8,7 +8,7 @@
 
 ## Description
 
-`pw accounts create` facilitates the creation of account resources.
+`pw create` facilitates the creation of account resources.
 
 ## Positional Arguments
 
