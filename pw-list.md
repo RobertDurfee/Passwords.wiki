@@ -1,14 +1,14 @@
 ## Name
 
-`pw accounts list` - List account resources.
+`pw list` - List account resources.
 
 ## Synopsis
 
-[`pw`](./pw) [`accounts`](./pw-accounts) [`list`](#name) [[`--domain-name`](#flags)=_`DOMAIN_NAME`_] [[`--domain-name-ends-with`](#flags)=_`DOMAIN_NAME_SUFFIX`_] [[`--domain-name-contains`](#flags)=_`DOMAIN_NAME_PATTERN`_] [[`--username`](#flags)=_`USERNAME`_] [[`--username-starts-with`](#flags)=_`USERNAME_PREFIX`_] [[`--username-contains`](#flags)=_`USERNAME_PATTERN`_] [[`--created-at`](#flags)=_`CREATED_AT`_] [[`--created-before`](#flags)=_`CREATED_BEFORE`_] [[`--created-after`](#flags)=_`CREATED_AFTER`_] [[`--modified-at`](#flags)=_`MODIFIED_AT`_] [[`--modified-before`](#flags)=_`MODIFIED_BEFORE`_] [[`--modified-after`](#flags)=_`MODIFIED_AFTER`_] [[`--accessed-at`](#flags)=_`ACCESSED_AT`_] [[`--accessed-before`](#flags)=_`ACCESSED_BEFORE`_] [[`--accessed-after`](#flags)=_`ACCESSED_AFTER`_] [[`--order-by`](#flags)=_`FIELD`_] [[`--order`](#flags)=_`DIRECTION`_] [_[`PW_WIDE_FLAGS`](#pw-wide-flags)_]
+[`pw`](./pw) [`list`](#name) [[`--domain-name`](#flags)=_`DOMAIN_NAME`_] [[`--domain-name-ends-with`](#flags)=_`DOMAIN_NAME_SUFFIX`_] [[`--domain-name-contains`](#flags)=_`DOMAIN_NAME_PATTERN`_] [[`--username`](#flags)=_`USERNAME`_] [[`--username-starts-with`](#flags)=_`USERNAME_PREFIX`_] [[`--username-contains`](#flags)=_`USERNAME_PATTERN`_] [[`--created-at`](#flags)=_`CREATED_AT`_] [[`--created-before`](#flags)=_`CREATED_BEFORE`_] [[`--created-after`](#flags)=_`CREATED_AFTER`_] [[`--modified-at`](#flags)=_`MODIFIED_AT`_] [[`--modified-before`](#flags)=_`MODIFIED_BEFORE`_] [[`--modified-after`](#flags)=_`MODIFIED_AFTER`_] [[`--accessed-at`](#flags)=_`ACCESSED_AT`_] [[`--accessed-before`](#flags)=_`ACCESSED_BEFORE`_] [[`--accessed-after`](#flags)=_`ACCESSED_AFTER`_] [[`--order-by`](#flags)=_`FIELD`_] [[`--order`](#flags)=_`DIRECTION`_] [_[`PW_WIDE_FLAGS`](#pw-wide-flags)_]
 
 ## Description
 
-`pw accounts list` displays account resources.
+`pw list` displays account resources.
 
 ## Flags
 
@@ -87,5 +87,5 @@ These flags are available to all commands: [`--certificate`](./pw#global-flags),
 ## Example
 
 ```
-pw accounts list --domain-name-ends-with=example.suffix --order=desc --order-by=username
+pw list --domain-name-ends-with=example.suffix --order=desc --order-by=username
 ```
