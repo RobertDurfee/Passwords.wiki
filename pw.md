@@ -4,7 +4,7 @@
 
 ## Synopsis
 
-[`pw`](#name) _[`GROUP`](#groups)_ | _[`COMMAND`](#commands)_ [[`--certificate`](#global-flags)=_`CERTIFICATE`_] [[`--certificate-authority`](#global-flags)=_`CERTIFICATE_AUTHORITY`_] [[`--configuration`](#global-flags)=_`CONFIGURATION`_] [[`--key`](#global-flags)=_`KEY`_] [[`--no-colors`](#global-flags)] [[`--one`](#global-flags)] [[`--yes`](#global-flags)]
+[`pw`](#name) _[`COMMAND`](#commands)_ [[`--certificate`](#global-flags)=_`CERTIFICATE`_] [[`--certificate-authority`](#global-flags)=_`CERTIFICATE_AUTHORITY`_] [[`--configuration`](#global-flags)=_`CONFIGURATION`_] [[`--key`](#global-flags)=_`KEY`_] [[`--no-colors`](#global-flags)] [[`--one`](#global-flags)] [[`--yes`](#global-flags)]
 
 ## Description
 
@@ -40,14 +40,6 @@ Only display the first result.
 
 Automatic `yes` to prompts; assume `yes` as answer to all prompts and run non-interactively.
 
-## Groups
-
-_`GROUP`_ is one of the following:
-
-[`accounts`](./pw-accounts)
-
-Create and manipulate account resources.
-
 ## Commands
 
 _`COMMAND`_ is one of the following:
@@ -55,3 +47,23 @@ _`COMMAND`_ is one of the following:
 [`init`](./pw-init)
 
 Initialize or reinitialize `pw`.
+
+[`create`](./pw-create)
+
+Create account resources.
+
+[`delete`](./pw-delete)
+
+Delete account resources.
+
+[`list`](./pw-list)
+
+List account resources.
+
+[`set-password`](./pw-set‐password)
+
+Set password for account resources.
+
+[`set-username`](./pw-set‐username)
+
+Set username for account resources.
