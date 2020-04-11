@@ -1,10 +1,10 @@
 ## Name
 
-`pw accounts create` - Create account resources.
+`pw create` - Create account resources.
 
 ## Synopsis
 
-[`pw`](./pw) [`accounts`](./pw-accounts) [`create`](#name) _[`DOMAIN_NAME`](#positional-arguments)_ _[`USERNAME`](#positional-arguments)_ _[`PASSWORD`](#positional-arguments)_ [_[`PW_WIDE_FLAGS`](#pw-wide-flags)_]
+[`pw`](./pw) [`create`](#name) _[`DOMAIN_NAME`](#positional-arguments)_ _[`USERNAME`](#positional-arguments)_ _[`PASSWORD`](#positional-arguments)_ [_[`PW_WIDE_FLAGS`](#pw-wide-flags)_]
 
 ## Description
 
