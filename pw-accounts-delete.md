@@ -8,7 +8,7 @@
 
 ## Description
 
-`pw accounts delete` deletes one or more account resources.
+`pw delete` deletes one or more account resources.
 
 ## Flags
 
