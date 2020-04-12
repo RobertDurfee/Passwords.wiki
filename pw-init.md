@@ -2,6 +2,8 @@
 
 `pw init` - Initialize or reinitialize `pw`.
 
+_(The `pw init` CLI command handler code can be found [here](../blob/master/cli/main.js#L568).)_
+
 ## Synopsis
 
 [`pw`](./pw) [`init`](#name) [[_`PW_WIDE_FLAGS`_](#pw-wide-flags)]
