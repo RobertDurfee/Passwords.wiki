@@ -1,3 +1,5 @@
+_(The `pw` CLI code can be found [here](../blob/master/cli/main.js).)_
+
 ## Name
 
 `pw` - Command-line interface for remote encrypted password storage.
