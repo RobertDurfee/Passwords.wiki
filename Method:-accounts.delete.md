@@ -1,6 +1,6 @@
 Deletes the specified account resource.
 
-_(The REST API endpoint handler code can be found [here](../../blob/master/api/main.js#L229).)_
+_(The REST API endpoint handler code can be found [here](../blob/master/api/main.js#L229).)_
 
 ## HTTP request
 
