@@ -8,7 +8,9 @@
 
 ## Description
 
-`pw init` initializes or reinitializes the `pw` configuration by registering the user and creating authenticated certificates. This is an interactive command requiring email verification.
+`pw init` initializes or reinitializes the `pw` configuration by registering the user and creating authenticated certificates. 
+
+This is an interactive command requiring email verification from the certificate authority.
 
 ## `pw` Wide Flags
 
