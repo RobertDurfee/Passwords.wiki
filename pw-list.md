@@ -2,6 +2,8 @@
 
 `pw list` - List account resources.
 
+_(The `pw list` CLI command handler code can be found [here](../blob/master/cli/main.js#L471).)_
+
 ## Synopsis
 
 [`pw`](./pw) [`list`](#name) [[`--domain-name`](#flags)=_`DOMAIN_NAME`_] [[`--domain-name-ends-with`](#flags)=_`DOMAIN_NAME_SUFFIX`_] [[`--domain-name-contains`](#flags)=_`DOMAIN_NAME_PATTERN`_] [[`--username`](#flags)=_`USERNAME`_] [[`--username-starts-with`](#flags)=_`USERNAME_PREFIX`_] [[`--username-contains`](#flags)=_`USERNAME_PATTERN`_] [[`--created-at`](#flags)=_`CREATED_AT`_] [[`--created-before`](#flags)=_`CREATED_BEFORE`_] [[`--created-after`](#flags)=_`CREATED_AFTER`_] [[`--modified-at`](#flags)=_`MODIFIED_AT`_] [[`--modified-before`](#flags)=_`MODIFIED_BEFORE`_] [[`--modified-after`](#flags)=_`MODIFIED_AFTER`_] [[`--accessed-at`](#flags)=_`ACCESSED_AT`_] [[`--accessed-before`](#flags)=_`ACCESSED_BEFORE`_] [[`--accessed-after`](#flags)=_`ACCESSED_AFTER`_] [[`--order-by`](#flags)=_`FIELD`_] [[`--order`](#flags)=_`DIRECTION`_] [_[`PW_WIDE_FLAGS`](#pw-wide-flags)_]
