@@ -2,6 +2,8 @@
 
 `pw create` - Create account resources.
 
+_(The `pw create` CLI command handler code can be found [here](../blob/master/cli/main.js#L478).)_
+
 ## Synopsis
 
 [`pw`](./pw) [`create`](#name) _[`DOMAIN_NAME`](#positional-arguments)_ _[`USERNAME`](#positional-arguments)_ _[`PASSWORD`](#positional-arguments)_ [_[`PW_WIDE_FLAGS`](#pw-wide-flags)_]
