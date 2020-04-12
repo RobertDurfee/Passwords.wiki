@@ -1,3 +1,5 @@
+_(The REST `accounts` resource code can be found [here](../blob/master/api/main.js).)_
+
 ## Resource: `account`
 
 Represents an account resource.
