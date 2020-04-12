@@ -1,4 +1,4 @@
-_(The REST `accounts` resource code can be found [here](../blob/master/api/main.js).)_
+_(The REST `accounts` resource code can be found [here](../blob/master/api/main.js#L124).)_
 
 ## Resource: `account`
 
