@@ -4,17 +4,11 @@
 
 ## Synopsis
 
-[`pw`](./pw) [`init`](#name) [_`USERNAME`_](#positional-arguments) [[_`PW_WIDE_FLAGS`_](#pw-wide-flags)]
+[`pw`](./pw) [`init`](#name) [[_`PW_WIDE_FLAGS`_](#pw-wide-flags)]
 
 ## Description
 
-`pw init` initializes or reinitializes the `pw` configuration by registering the user and creating authenticated certificates.
-
-## Positional Arguments
-
-_`USERNAME`_
-
-The username for the newly initialized user. Ideally, this should be a complete email address for uniqueness, but this is not necessary.
+`pw init` initializes or reinitializes the `pw` configuration by registering the user and creating authenticated certificates. This is an interactive command requiring email verification.
 
 ## `pw` Wide Flags
 
@@ -23,5 +17,5 @@ These flags are available to all commands: [`--certificate`](./pw#global-flags),
 ## Example
 
 ```
-pw init robert@durfee.io
+pw init
 ```
