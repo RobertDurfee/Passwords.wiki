@@ -1,5 +1,7 @@
 Sets an account resource's password.
 
+_(The REST API endpoint handler code can be found [here](../blob/master/api/main.js#L517).)_
+
 ## HTTP request
 
 ```
