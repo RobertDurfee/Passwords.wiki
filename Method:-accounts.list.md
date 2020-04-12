@@ -1,5 +1,7 @@
 Retrieves the list of account resources.
 
+_(The REST API endpoint handler code can be found [here](../../blob/master/api/main.js#L405).)_
+
 ## HTTP request
 
 ```
